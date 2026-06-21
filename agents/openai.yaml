@@ -1,0 +1,4 @@
+interface:
+  display_name: "EMD Harness"
+  short_description: "Design feedback-aware AI harness loops."
+  default_prompt: "Use $emd-harness to add structured Error-Memory-Delta feedback to this AI workflow."
